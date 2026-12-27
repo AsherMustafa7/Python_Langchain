@@ -1,0 +1,4 @@
+2026-12-28 03:32:41 | gemini_app | INFO | Gemini application started
+2026-12-28 03:32:41 | gemini_app | WARNING | API response is taking longer than expected
+2026-12-28 03:32:41 | gemini_app | ERROR | Gemini API request failed
+2026-12-28 03:32:41 | gemini_app | CRITICAL | Application cannot continue
