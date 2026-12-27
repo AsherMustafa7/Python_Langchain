@@ -38,6 +38,8 @@ print("-"*50)
 print("Type of complaint:",type(complaint))
 print("-"*50)
 print(complaint.sentiment.value)
+print("complaint catagory: ",complaint.complaint_category)
+
 
 Back_to_Json= complaint.model_dump_json()
 print("Back_to_Json:", Back_to_Json)

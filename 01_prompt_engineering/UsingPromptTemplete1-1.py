@@ -1,6 +1,7 @@
 
 from langchain_core.prompts import PromptTemplate
 
+
 customer_prompt = PromptTemplate.from_template(
         """
     You are a professional customer support assistant.

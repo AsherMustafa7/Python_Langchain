@@ -70,3 +70,7 @@ outputparser(response1)
 import json
 parsed_data_dict = json.loads(response1.content[0]["text"])
 print("\nParsed Data Dictionary:", parsed_data_dict)
+
+print("-"*50)
+
+print(response1.content)
