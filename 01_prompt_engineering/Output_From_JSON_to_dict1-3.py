@@ -6,6 +6,7 @@ import json
 # Load environment variables from .env
 load_dotenv()
 
+
 def outputparser(response: BaseMessage):
     """
     Function to parse the output from Gemini's response.
