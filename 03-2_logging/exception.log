@@ -1,0 +1,6 @@
+2026-12-28 03:42:34 | ERROR | exception_demo | Cannot divide a number by zero
+Traceback (most recent call last):
+  File "D:\BridgeLabz_phase2\Python_GenAI\Python_Langchain\03-2_logging\exception_logging(5).py", line 27, in divide_numbers
+    result = first_number / second_number
+             ~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+ZeroDivisionError: division by zero
